@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QIS College of Engineering & Technology</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-logo">
+        <i class="fas fa-university"></i>
+        <span>QIS College</span>
+      </div>
+      <div class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></div>
+      <ul class="nav-links" id="navLinks">
+        <li>
+          <a href="#home" class="nav-link active"
+            ><i class="fas fa-home"></i> Home</a
+          >
+        </li>
+        <li>
+          <a href="#about" class="nav-link"
+            ><i class="fas fa-info-circle"></i> About</a
+          >
+        </li>
+        <li>
+          <a href="#placements" class="nav-link"
+            ><i class="fas fa-briefcase"></i> Placements</a
+          >
+        </li>
+        <li>
+          <a href="#academics" class="nav-link"
+            ><i class="fas fa-graduation-cap"></i> Academics</a
+          >
+        </li>
+        <li>
+          <a href="#contact" class="nav-link"
+            ><i class="fas fa-envelope"></i> Contact</a
+          >
+        </li>
+      </ul>
+      <div class="nav-auth" id="navAuth">
+        <a href="signin.html" class="btn-signin"
+          ><i class="fas fa-sign-in-alt"></i> Sign In</a
+        >
+        <a href="signup.html" class="btn-signup"
+          ><i class="fas fa-user-plus"></i> Sign Up</a
+        >
+      </div>
+      <div class="nav-user hidden" id="navUser">
+        <span id="userName"><i class="fas fa-user-circle"></i> </span>
+        <button onclick="signOut()" class="btn-signout">
+          <i class="fas fa-sign-out-alt"></i> Sign Out
+        </button>
+      </div>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Welcome to <span>QIS College</span></h1>
+        <p>Shaping Tomorrow's Engineers & Leaders</p>
+        <a href="#about" class="hero-btn"
+          >Explore More <i class="fas fa-arrow-down"></i
+        ></a>
+      </div>
+    </section>
+
+    <!-- COLLEGE IMAGE + INFO -->
+    <section id="about" class="about-section">
+      <div class="section-header">
+        <span class="section-tag">Our Campus</span>
+        <h2>About QIS College</h2>
+      </div>
+
+      <div class="college-image-wrap">
+        <img
+          src="qis_img.jpg"
+          alt="QIS College Campus"
+          class="college-img"
+          onerror="
+            this.src =
+              'https://via.placeholder.com/1100x450/1a3a5c/ffffff?text=QIS+College+Campus+Photo'
+          "
+        />
+        <div class="img-caption">
+          <i class="fas fa-map-marker-alt"></i> QIS Campus, Ongole, Andhra
+          Pradesh
+        </div>
+      </div>
+
+      <div class="about-info">
+        <p>
+          <strong>QIS College of Engineering and Technology</strong>,
+          established in 2001, is one of the premier engineering institutions in
+          Andhra Pradesh, affiliated to
+          <strong
+            >Jawaharlal Nehru Technological University (JNTU), Kakinada</strong
+          >
+          and approved by the
+          <strong>All India Council for Technical Education (AICTE)</strong>.
+          Located in the heart of Ongole, the college is spread across a
+          sprawling green campus with modern infrastructure and state-of-the-art
+          facilities.
+        </p>
+        <p>
+          The institution offers undergraduate and postgraduate programs across
+          disciplines including Computer Science Engineering, Electronics &
+          Communication Engineering, Mechanical Engineering, Civil Engineering,
+          Electrical & Electronics Engineering, and MBA. With a strong emphasis
+          on academic excellence, practical learning, and holistic development,
+          QIS has produced thousands of successful engineers and professionals.
+        </p>
+        <p>
+          QIS College is renowned for its dedicated faculty, fully equipped
+          laboratories, expansive library resources, and vibrant student life.
+          The college maintains active collaborations with leading industries
+          and IT organizations to ensure students receive real-world exposure
+          and placement-ready training. Its consistent placement record reflects
+          the institution's commitment to bridging the gap between academics and
+          industry requirements.
+        </p>
+        <p>
+          Beyond academics, QIS nurtures creativity, leadership, and community
+          values through cultural festivals, sports events, technical symposia,
+          NSS activities, and innovation cells. The campus provides a safe,
+          inclusive, and intellectually stimulating environment for students
+          from across the country to grow both professionally and personally.
+        </p>
+
+        <div class="stats-row">
+          <div class="stat-card">
+            <i class="fas fa-users"></i>
+            <h3>5,000+</h3>
+            <p>Students Enrolled</p>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-chalkboard-teacher"></i>
+            <h3>200+</h3>
+            <p>Expert Faculty</p>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-award"></i>
+            <h3>20+</h3>
+            <p>Years of Excellence</p>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-building"></i>
+            <h3>12+</h3>
+            <p>Departments</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLACEMENTS SECTION -->
+    <section id="placements" class="placements-section">
+      <div class="section-header light">
+        <span class="section-tag">Career Success</span>
+        <h2>Placements</h2>
+        <p>
+          Our students are placed in top MNCs and startups across India and
+          abroad.
+        </p>
+      </div>
+      <div class="placement-grid">
+        <div class="placement-card">
+          <i class="fas fa-laptop-code"></i>
+          <h3>TCS</h3>
+          <p>Tata Consultancy Services</p>
+        </div>
+        <div class="placement-card">
+          <i class="fas fa-cloud"></i>
+          <h3>Infosys</h3>
+          <p>Infosys Technologies</p>
+        </div>
+        <div class="placement-card">
+          <i class="fas fa-microchip"></i>
+          <h3>Wipro</h3>
+          <p>Wipro Technologies</p>
+        </div>
+        <div class="placement-card">
+          <i class="fas fa-database"></i>
+          <h3>HCL</h3>
+          <p>HCL Technologies</p>
+        </div>
+        <div class="placement-card">
+          <i class="fas fa-code"></i>
+          <h3>Tech Mahindra</h3>
+          <p>Tech Mahindra Ltd</p>
+        </div>
+        <div class="placement-card">
+          <i class="fas fa-server"></i>
+          <h3>Capgemini</h3>
+          <p>Capgemini India</p>
+        </div>
+      </div>
+      <div class="placement-stats">
+        <div class="pstat">
+          <span>92%</span>
+          <p>Placement Rate</p>
+        </div>
+        <div class="pstat">
+          <span>₹8 LPA</span>
+          <p>Avg. Package</p>
+        </div>
+        <div class="pstat">
+          <span>₹32 LPA</span>
+          <p>Highest Package</p>
+        </div>
+        <div class="pstat">
+          <span>150+</span>
+          <p>Recruiting Companies</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACADEMICS SECTION -->
+    <section id="academics" class="academics-section">
+      <div class="section-header">
+        <span class="section-tag">Programs Offered</span>
+        <h2>Academics</h2>
+      </div>
+      <div class="academics-grid">
+        <div class="academic-card">
+          <div class="ac-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>B.Tech CSE</h3>
+          <p>
+            Computer Science & Engineering with specializations in AI, ML,
+            Cybersecurity and Cloud Computing.
+          </p>
+        </div>
+        <div class="academic-card">
+          <div class="ac-icon"><i class="fas fa-broadcast-tower"></i></div>
+          <h3>B.Tech ECE</h3>
+          <p>
+            Electronics & Communication Engineering covering VLSI, Embedded
+            Systems, and Signal Processing.
+          </p>
+        </div>
+        <div class="academic-card">
+          <div class="ac-icon"><i class="fas fa-cogs"></i></div>
+          <h3>B.Tech Mechanical</h3>
+          <p>
+            Mechanical Engineering with focus on Design, Manufacturing, and
+            Thermal Engineering.
+          </p>
+        </div>
+        <div class="academic-card">
+          <div class="ac-icon"><i class="fas fa-bolt"></i></div>
+          <h3>B.Tech EEE</h3>
+          <p>
+            Electrical & Electronics Engineering emphasizing Power Systems,
+            Control, and Drives.
+          </p>
+        </div>
+        <div class="academic-card">
+          <div class="ac-icon"><i class="fas fa-hard-hat"></i></div>
+          <h3>B.Tech Civil</h3>
+          <p>
+            Civil Engineering covering Structural, Environmental, and
+            Transportation Engineering.
+          </p>
+        </div>
+        <div class="academic-card">
+          <div class="ac-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>MBA</h3>
+          <p>
+            Master of Business Administration with dual specializations in
+            Finance, HR, and Marketing.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+      <div class="section-header light">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Contact Us</h2>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info">
+          <div class="cinfo-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Address</h4>
+              <p>
+                QIS College of Engineering & Technology, Ongole, Prakasam
+                District, Andhra Pradesh – 523272
+              </p>
+            </div>
+          </div>
+          <div class="cinfo-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 86399 12345</p>
+            </div>
+          </div>
+          <div class="cinfo-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>info@qiscet.edu.in</p>
+            </div>
+          </div>
+          <div class="cinfo-item">
+            <i class="fas fa-globe"></i>
+            <div>
+              <h4>Website</h4>
+              <p>www.qiscet.edu.in</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="submitContact(event)">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder="Subject" required />
+          </div>
+          <div class="form-group">
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div id="formMsg" class="form-msg hidden"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <i class="fas fa-university"></i> QIS College of Engineering &
+          Technology
+        </div>
+        <p>
+          &copy; 2024 QIS College. All rights reserved. | Affiliated to JNTU
+          Kakinada | Approved by AICTE
+        </p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="auth.js"></script>
+  </body>
+</html>

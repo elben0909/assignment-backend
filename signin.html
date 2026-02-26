@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In – QIS College</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body class="auth-page">
+    <div class="auth-bg">
+      <div class="auth-shapes">
+        <div class="shape s1"></div>
+        <div class="shape s2"></div>
+        <div class="shape s3"></div>
+      </div>
+    </div>
+
+    <div class="auth-container">
+      <div class="auth-left">
+        <div class="auth-brand">
+          <i class="fas fa-university"></i>
+          <h2>QIS College</h2>
+          <p>Engineering & Technology</p>
+        </div>
+        <div class="auth-quote">
+          <blockquote>
+            "Education is the most powerful weapon which you can use to change
+            the world."
+          </blockquote>
+          <cite>— Nelson Mandela</cite>
+        </div>
+        <div class="auth-footer-links">
+          <a href="index.html"><i class="fas fa-home"></i> Back to Home</a>
+        </div>
+      </div>
+
+      <div class="auth-right">
+        <div class="auth-card">
+          <div class="auth-card-header">
+            <h2>Welcome Back</h2>
+            <p>Sign in to your QIS portal account</p>
+          </div>
+
+          <div id="authMsg" class="auth-msg hidden"></div>
+
+          <form id="signinForm" onsubmit="handleSignIn(event)">
+            <div class="input-group">
+              <label><i class="fas fa-user"></i> Username</label>
+              <input
+                type="text"
+                id="username"
+                placeholder="Enter your username"
+                required
+                autocomplete="username"
+              />
+            </div>
+            <div class="input-group">
+              <label><i class="fas fa-lock"></i> Password</label>
+              <div class="password-wrap">
+                <input
+                  type="password"
+                  id="password"
+                  placeholder="Enter your password"
+                  required
+                  autocomplete="current-password"
+                />
+                <button
+                  type="button"
+                  class="toggle-pwd"
+                  onclick="togglePassword('password')"
+                >
+                  <i class="fas fa-eye" id="eyeIcon"></i>
+                </button>
+              </div>
+            </div>
+            <div class="form-options">
+              <label class="remember"
+                ><input type="checkbox" /> Remember me</label
+              >
+              <a href="#" class="forgot">Forgot password?</a>
+            </div>
+            <button type="submit" class="auth-btn" id="signinBtn">
+              <span id="btnText"
+                ><i class="fas fa-sign-in-alt"></i> Sign In</span
+              >
+              <span id="btnLoader" class="hidden"
+                ><i class="fas fa-spinner fa-spin"></i> Signing in...</span
+              >
+            </button>
+          </form>
+
+          <div class="auth-divider"><span>Demo Credentials</span></div>
+          <div class="demo-creds">
+            <span
+              ><i class="fas fa-user-tie"></i> <strong>admin</strong> /
+              admin123</span
+            >
+            <span
+              ><i class="fas fa-user-graduate"></i> <strong>student</strong> /
+              student123</span
+            >
+          </div>
+
+          <p class="auth-switch">
+            Don't have an account? <a href="signup.html">Sign Up</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script src="auth.js"></script>
+  </body>
+</html>
